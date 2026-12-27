@@ -2,6 +2,9 @@
 
 A desktop-based Restaurant Management System built using Electron.js, HTML, CSS, JavaScript, and Supabase. The application helps restaurant owners and staff efficiently manage tables, customer orders, order history, and sales records through an intuitive user interface.
 
+## Live link
+-> https://drive.google.com/file/d/1BElSv0PzPg7yoCGbIV_yviP8lWjVAyP3/view
+
 ## 📸 Project Screenshots
 
 ### 1. Home Page
